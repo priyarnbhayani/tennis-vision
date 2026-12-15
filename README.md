@@ -6,10 +6,10 @@ The [sampling example](check_example.py) asks for four frames from a two-frame c
 
 ## Notebook guide
 
-- [00_sanity_check_data](notebooks/00_sanity_check_data.ipynb)
-- [01_baseline_from_scratch](notebooks/01_baseline_from_scratch.ipynb)
-- [02_finetune_pretrained](notebooks/02_finetune_pretrained.ipynb)
-- [03_evaluation_and_figures](notebooks/03_evaluation_and_figures.ipynb)
+- [00. Checking the video clips](notebooks/00_sanity_check_data.ipynb)
+- [01. Training a baseline from scratch](notebooks/01_baseline_from_scratch.ipynb)
+- [02. Fine-tuning the video model](notebooks/02_finetune_pretrained.ipynb)
+- [03. Comparing predictions](notebooks/03_evaluation_and_figures.ipynb)
 
 ## Running the notebooks
 
