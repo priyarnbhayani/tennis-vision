@@ -14,3 +14,9 @@ Open these files in Jupyter. Saved cell outputs and execution metadata have been
 - [03_evaluation_and_figures](notebooks/03_evaluation_and_figures.ipynb)
 
 This source selection excludes the original data, credentials and model weights. Some experiments require additional local inputs.
+
+## Running the notebooks
+
+Run the data check from the project root and inspect `splits.csv` before training. Run the baseline and fine-tuning notebooks with the same split. The evaluation notebook expects `baseline_best.pt` and `finetune_r3d18_best.pt`. Keep clips from one source recording in a single split and inspect the confusion matrix for strokes that the models repeatedly confuse.
+
+Use a separate environment for this project. Install the main packages with `python -m pip install jupyterlab -r requirements.txt`. Run `python check_example.py` to check `uniform_sample_indices` on small inputs without loading a model or reading the study data. Open the notebooks with `jupyter lab`. Check any installation cells against your hardware before running them.
